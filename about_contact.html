@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>DonationX - About / Contact</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- Main Container -->
+  <div class="d-flex min-vh-100">
+
+    <!-- Sidebar -->
+    <aside id="sidebar">
+
+      <!-- Logo -->
+      <div class="sidebar-logo">
+        <i class="bi bi-heart-fill"></i>
+        <span class="menu-text">GivelySum</span>
+      </div>
+
+      <!-- Side Navbar -->
+      <div class="sidebar-nav">
+        <a href="index.html"><i class="bi bi-speedometer2"></i><span class="menu-text">Dashboard</span></a>
+        <a href="donation_causes.html"><i class="bi bi-gift"></i><span class="menu-text">Donation Causes</span></a>
+        <a href="needy_contacts.html"><i class="bi bi-people"></i><span class="menu-text">Needy Contacts</span></a>
+        <a href="donation_givers.html"><i class="bi bi-person-hearts"></i><span class="menu-text">Donation Givers</span></a>
+        <a href="reports.html"><i class="bi bi-bar-chart"></i><span class="menu-text">Reports</span></a>
+        <a href="about_contact.html" class="active"><i class="bi bi-info-circle"></i><span class="menu-text">About / Contact</span></a>
+      </div>
+
+      <!-- BOTTOM ACTION -->
+      <div class="sidebar-footer">
+        <button class="btn" id="toggleBtn" onclick="
+          const sb = document.getElementById('sidebar');
+          const ic = this.querySelector('i');
+          sb.classList.toggle('collapsed');
+          ic.className = sb.classList.contains('collapsed') ? 'bi bi-list' : 'bi bi-x';">
+          <i class="bi bi-x"></i>
+        </button>
+      </div>
+
+    </aside>
+
+    <!-- Main content -->
+    <div id="content" class="flex-grow-1">
+        <!-- Topbar -->
+        <div class="topbar">
+          <div class="topbar-left">
+            <h1 class="page-title">About / Contact</h1>
+            <div class="search-group">
+              <input class="form-control" placeholder="Search causes, donors...">
+              <button class="btn btn-success" type="submit">
+                <i class="bi bi-search"></i>
+              </button>
+              <button class="btn btn-outline-secondary btn-filter" type="button">
+                <i class="bi bi-filter"></i>
+              </button>
+            </div>
+          </div>
+          <div class="user-info">
+            <i class="bi bi-person-circle"></i>
+            <span>Usama Aslam</span>
+          </div>
+        </div>
+
+        <!-- Page Content -->
+        <div class="page-content">
+
+        <div class="card p-4 mb-4 border-0 shadow-sm">
+            <h3 class="fw-bold mb-3">About GivelySum</h3>
+            <p class="text-muted mb-0">
+            GivelySum is a community-driven platform connecting donors with people
+            in urgent need while maintaining transparency and trust. We believe in the power
+            of collective giving to transform lives and build stronger communities.
+            </p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+              <div class="card p-4 h-100 border-0 shadow-sm">
+                <h5 class="fw-bold mb-3">
+                  <i class="bi bi-envelope-fill text-primary me-2"></i>Contact Information
+                </h5>
+                <p class="mb-2">
+                  <i class="bi bi-geo-alt-fill text-primary me-2"></i>
+                  <strong>Address:</strong> Blue Area, Islamabad
+                </p>
+                <p class="mb-2">
+                  <i class="bi bi-envelope-fill text-primary me-2"></i>
+                  <strong>Email:</strong> support@udevs.pk
+                </p>
+                <p class="mb-0">
+                  <i class="bi bi-telephone-fill text-primary me-2"></i>
+                  <strong>Phone:</strong> +92 324 9351851
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="card p-4 h-100 border-0 shadow-sm" style="background: #3b82f6;">
+                <h5 class="fw-bold mb-3 text-white">
+                  <i class="bi bi-graph-up-arrow me-2"></i>Our Impact
+                </h5>
+                <p class="fw-semibold text-white mb-3" style="font-size: 1.1rem;">
+                  Over 5,000 lives touched across Pakistan through compassionate giving and community support.
+                </p>
+                <div class="d-flex gap-4 mt-3">
+                  <div class="text-white">
+                    <div class="fs-4 fw-bold">5,000+</div>
+                    <small>Lives Impacted</small>
+                  </div>
+                  <div class="text-white">
+                    <div class="fs-4 fw-bold">1,200+</div>
+                    <small>Donors</small>
+                  </div>
+                  <div class="text-white">
+                    <div class="fs-4 fw-bold">350+</div>
+                    <small>Causes Funded</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+        </div>
+
+        <div class="card p-4 mt-4 border-0 shadow-sm">
+          <h5 class="fw-bold mb-3">
+            <i class="bi bi-heart-fill text-danger me-2"></i>Our Mission
+          </h5>
+          <p class="text-muted mb-0">
+            To create a transparent and accessible platform where every act of generosity makes a meaningful difference. 
+            We strive to bridge the gap between those who want to help and those who need assistance, ensuring that 
+            donations reach the right people at the right time.
+          </p>
+        </div>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+          <div class="footer-container">
+
+              <!-- Brand Column -->
+              <div class="footer-col brand">
+                  <div class="brand-title">
+                      <span class="logo">❤</span>
+                      <h3>DonationX</h3>
+                  </div>
+                  <p>
+                      A modern humanitarian platform designed to empower change
+                      through transparent and secure digital donations.
+                  </p>
+
+                  <div class="social-icons">
+                      <a href="#">🐦</a>
+                      <a href="#">💼</a>
+                      <a href="#">✉</a>
+                  </div>
+              </div>
+
+              <!-- Navigation -->
+              <div class="footer-col">
+                  <h4>NAVIGATION</h4>
+                  <ul>
+                      <li><a href="#">Causes</a></li>
+                      <li><a href="#">Recent Donors</a></li>
+                      <li><a href="#">Verified Needy</a></li>
+                      <li><a href="#">Success Stories</a></li>
+                  </ul>
+              </div>
+
+              <!-- Company -->
+              <div class="footer-col">
+                  <h4>COMPANY</h4>
+                  <ul>
+                      <li><a href="#">About Us</a></li>
+                      <li><a href="#">Privacy Policy</a></li>
+                      <li><a href="#">Terms of Service</a></li>
+                      <li><a href="#">U Devs Branding</a></li>
+                  </ul>
+              </div>
+
+              <!-- Contact -->
+              <div class="footer-col">
+                  <h4>CONTACT</h4>
+                  <p>📧 support@udevs.pk</p>
+                  <p>📞 +92 324 9351851</p>
+
+                  <div class="subscribe">
+                      <h5>Stay Updated</h5>
+                      <div class="subscribe-box">
+                          <input type="email" placeholder="Email">
+                          <button>Join</button>
+                      </div>
+                  </div>
+              </div>
+
+          </div>
+
+          <div class="footer-bottom">
+              <p>© 2026 U Devs Donation Platform. All rights reserved.</p>
+              <div class="legal-links">
+                  <a href="#">Privacy</a>
+                  <a href="#">Legal</a>
+                  <a href="#">Cookies</a>
+              </div>
+          </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
